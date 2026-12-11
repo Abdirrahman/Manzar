@@ -21,9 +21,9 @@ jobs:
             args: ""
           - platform: windows-latest
             args: ""
-          - platform: macos-13
+          - platform: macos-15-intel
             args: ""
-          - platform: macos-14
+          - platform: macos-15
             args: ""
 
     steps:
